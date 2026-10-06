@@ -1,6 +1,6 @@
 # Hi there 👋, I'm Weijie Xi
 
-I am an AIGC Algorithm Researcher at **VIVO**, specializing in image and video editing. 
+I am an AIGC Algorithm Researcher at **vivo**, specializing in image and video editing. 
 
 - 🚀 Previously at: ByteDance
 - 🎓 Education: M.S. from USTC, B.S. from CQU
